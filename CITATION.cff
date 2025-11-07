@@ -1,0 +1,47 @@
+cff-version: 1.0.1
+message: Please cite this software using these metadata.
+title: Breakout Parkour
+authors:
+  - family-names: 'Vieira'
+    given-names: 'Diego Polanski de Freitas'
+  - family-names: 'de Almeida'
+    given-names: 'Edson Pimenta'
+  - family-names: 'Gontijo'
+    given-names: 'Gabriel Rangel'
+  - family-names: 'Toledo'
+    given-names: 'Luís Augusto Starling'
+  - family-names: 'Bello'
+    given-names: 'Mateus Nunes'
+  - family-names: 'Pinto'
+    given-names: 'Nalberth Henrique Vieira'
+  - family-names: 'Souza e Silva'
+    given-names: 'Pedro Henrique Bellone'
+  - family-names: 'Rossi'
+    given-names: 'Raphael Arnaut'
+  - family-names: 'Braga'
+    given-names: 'Túlio Gomes'
+  - family-names: 'Amaral'
+    given-names: 'Vitor Alexandre Moreira'
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: 'Mol'
+    given-names: 'Artur Martins'
+  - name-suffix: Professora
+    affiliation: PUC Minas
+    family-names: 'Nobre'
+    given-names: 'Cristiane Neri'
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: 'Costa'
+    given-names: 'Pedro Henrique Ramos'
+  - name-suffix: Professora
+    affiliation: PUC Minas
+    family-names: 'da Mota'
+    given-names: 'Rosilane Ribeiro'
+keywords:
+  - Breakout Parkour
+  - Parkour
+repository-code: https://github.com/ICEI-PUC-Minas-CC-TI/plmg-cc-ti4-2025-1-g07-breakout-parkour.git 
+license: CC-BY-4.0
+version: 1.0.0
+date-released: '2022-07-14'
